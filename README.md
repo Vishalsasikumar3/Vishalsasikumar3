@@ -64,10 +64,3 @@ Minimax AI computes optimal moves, Dobot physically draws symbols on paper · `P
 
 📍 Tempe, AZ · Open to 2027 internships & New Grad roles · F-1 · CPT/OPT eligible
 
-📄 ICSEIT 2K25 International Conference — "Innovative Campus Solutions: Building a Smart Education Application" | Apr 2025 | ISBN: 978-93-342-0319-6
-
-## Connect
-
-[LinkedIn](https://linkedin.com/in/vishalsasikumar) · [Email](mailto:vishal772574@gmail.com) · [GitHub](https://github.com/vishal-sasikumar)
-
-📍 Tempe, AZ · Open to 2027 internships & New Grad roles · F-1 · CPT/OPT eligible
