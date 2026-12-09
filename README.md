@@ -63,11 +63,3 @@ Minimax AI computes optimal moves, Dobot physically draws symbols on paper · `P
 [LinkedIn](https://linkedin.com/in/vishalsasikumar) · [Email](mailto:vishal772574@gmail.com) · [GitHub](https://github.com/vishal-sasikumar)
 
 📍 Tempe, AZ · Open to 2027 internships & New Grad roles · F-1 · CPT/OPT eligible
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vishalsasikumar-blue?style=flat&logo=linkedin)](https://linkedin.com/in/vishalsasikumar)
-[![Email](https://img.shields.io/badge/Email-vsasiku1@asu.edu-red?style=flat&logo=gmail)](mailto:vsasiku1@asu.edu)
-[![GitHub](https://img.shields.io/badge/GitHub-vishal--sasikumar-black?style=flat&logo=github)](https://github.com/vishal-sasikumar)
-
-📍 Tempe, AZ · Open to 2027 internships & New Grad roles · F-1 visa · CPT eligible
